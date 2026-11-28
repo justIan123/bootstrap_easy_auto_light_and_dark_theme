@@ -1,4 +1,6 @@
 /*!
+ * MADE BY CLAUDE
+
  * bootstrap_auto_theme.js
  * Plug-and-play light/dark toggle for Bootstrap 5.3+
  *

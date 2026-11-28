@@ -10,3 +10,5 @@ Make your Website easy to create dark mode and light mode with a few lines of co
       <span bootstrap_auto_theme="sun">☀️</span>
       <span bootstrap_auto_theme="moon">🌙</span>
     </button>
+
+# made by Claude
