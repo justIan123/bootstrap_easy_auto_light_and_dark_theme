@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theme toggle demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <script src="bootstrap_auto_theme.js"></script> -->
+  <script src="bootstrap_auto_theme.js"></script>
+</head>
+<body>
+  <div class="container py-5">
+    <h1 class="mb-4">Theme toggle demo</h1>
+
+    <p>1. Built-in sun and moon icons:</p>
+    <button bootstrap_auto_theme="theme-toggle" class="btn border mb-4"></button>
+
+    <p>2. Your own icons (can be &lt;img&gt;, &lt;span&gt;, &lt;i&gt;, and so on):</p>
+    <button bootstrap_auto_theme="theme-toggle" class="btn border">
+      <span bootstrap_auto_theme="sun">☀️</span>
+      <span bootstrap_auto_theme="moon">🌙</span>
+    </button>
+
+    <div class="card mt-4">
+      <div class="card-body">This Bootstrap card changes with the theme.</div>
+    </div>
+  </div>
+</body>
+</html>
